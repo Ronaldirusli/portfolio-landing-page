@@ -149,7 +149,7 @@ body {
   gap: var(--spacing-md);
 }
 
-.feature-card {
+.features-card {
   background: white;
   padding: var(--spacing-md);
   border-radius: var(--radius);
@@ -160,11 +160,11 @@ body {
   animation: fadeUp 1s ease forwards;
 }
 
-.feature-card:hover {
+.features-card:hover {
   transform: translateY(-10px) scale(1.03);
 }
 
-.feature-card__icon {
+.features-card__icon {
   font-size: 30px;
   margin-bottom: var(--spacing-sm);
 }
